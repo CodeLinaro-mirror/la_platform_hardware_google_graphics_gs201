@@ -13,9 +13,11 @@
 # limitations under the License.
 
 LOCAL_SRC_FILES += \
+	../../gs101/libhwc2.1/libcolormanager/DisplayColorModule.cpp \
 	../../gs101/libhwc2.1/libdevice/ExynosDeviceModule.cpp \
 	../../gs101/libhwc2.1/libmaindisplay/ExynosPrimaryDisplayModule.cpp \
 	../../gs101/libhwc2.1/libresource/ExynosMPPModule.cpp \
+	../../gs201/libhwc2.1/libresource/ExynosMPPModule.cpp \
 	../../gs101/libhwc2.1/libresource/ExynosResourceManagerModule.cpp	\
 	../../gs101/libhwc2.1/libexternaldisplay/ExynosExternalDisplayModule.cpp \
 	../../gs101/libhwc2.1/libvirtualdisplay/ExynosVirtualDisplayModule.cpp \
@@ -25,4 +27,5 @@ LOCAL_SRC_FILES += \
 LOCAL_CFLAGS += -DDISPLAY_COLOR_LIB=\"libdisplaycolor.so\"
 
 LOCAL_C_INCLUDES += \
+	$(TOP)/hardware/google/graphics/gs201/histogram \
 	$(TOP)/hardware/google/graphics/gs101/include
