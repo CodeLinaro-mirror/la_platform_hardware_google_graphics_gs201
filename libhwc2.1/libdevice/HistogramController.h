@@ -21,4 +21,5 @@
 class HistogramController : public HistogramDevice {
 public:
     HistogramController(ExynosDisplay* display) : HistogramDevice(display, 1, {}) {}
+    virtual void initPlatformHistogramCapability() override;
 };
